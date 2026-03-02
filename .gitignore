@@ -1,0 +1,6 @@
+# General
+node_modules
+config.yml
+.DS_Store
+package-lock.json
+assets/images/*
